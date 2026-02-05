@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "freecad": {
+      "command": "/Users/coben/Documents/MCP Freecad/freecad-mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "freecad_mcp"
+      ],
+      "env": {
+        "PYTHONPATH": "/Applications/FreeCAD.app/Contents/Resources/lib"
+      }
+    }
+  }
+}
